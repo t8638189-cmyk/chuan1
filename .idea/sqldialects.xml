@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="SqlDialectMappings">
+    <file url="file://$PROJECT_DIR$/server/src/main/java/com/tjetc/dao/impl/AdminDaoImpl.java" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/server/src/main/java/com/tjetc/dao/impl/ChargingRuleDaoImpl.java" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/server/src/main/java/com/tjetc/dao/impl/CouponDaoImpl.java" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/server/src/main/java/com/tjetc/dao/impl/CouponUsageDaoImpl.java" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/server/src/main/java/com/tjetc/dao/impl/CouponUserDaoImpl.java" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/server/src/main/java/com/tjetc/dao/impl/MonthlyRentalDaoImpl.java" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/server/src/main/java/com/tjetc/dao/impl/ParkingLotDaoImpl.java" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/server/src/main/java/com/tjetc/dao/impl/ParkingRecordDaoImpl.java" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/server/src/main/java/com/tjetc/dao/impl/ParkingSpaceDaoImpl.java" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/server/src/main/java/com/tjetc/dao/impl/ParkingZoneDaoImpl.java" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/server/src/main/java/com/tjetc/dao/impl/SpaceReservationDaoImpl.java" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/server/src/main/java/com/tjetc/dao/impl/UserDaoImpl.java" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/server/src/main/java/com/tjetc/dao/impl/VehicleDaoImpl.java" dialect="GenericSQL" />
+  </component>
+</project>
